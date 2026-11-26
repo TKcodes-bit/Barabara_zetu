@@ -731,7 +731,7 @@ The demonstration covers:
 
 **Institution:** African Leadership University
 
-**Developer:** [INSERT CONTRIBUTOR DETAILS]
+**Developer:** Thomas Kweya Odongo
 
 # 21. Acknowledgements and References
 
