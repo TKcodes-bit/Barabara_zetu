@@ -1,11 +1,9 @@
 # Barabara Zetu AI
 ## Intelligent Road Damage Detection and Monitoring System
+Link to Notebook: https://colab.research.google.com/drive/1jtGkutzdHmztEqeycK7olOnBysbv_5QI#scrollTo=5Yxe42vZyOxT
+Link to Drive with Data and Models: https://drive.google.com/drive/folders/1DC0cYaZ8B3XgWyHjSzaIYwURgKmhb2ze?usp=drive_link
 
-[![Python](https://img.shields.io/badge/Python-3.12-blue)](https://www.python.org/)
-[![YOLO](https://img.shields.io/badge/Model-YOLO11n-green)](https://docs.ultralytics.com/)
-[![FastAPI](https://img.shields.io/badge/API-FastAPI-009688)](https://fastapi.tiangolo.com/)
-[![Streamlit](https://img.shields.io/badge/Frontend-Streamlit-FF4B4B)](https://streamlit.io/)
-[![Docker](https://img.shields.io/badge/Deployment-Docker-2496ED)](https://www.docker.com/)
+
 
 **Barabara Zetu AI** is an end-to-end machine learning system designed to detect and classify road damage from images using computer vision and deep learning.
 
