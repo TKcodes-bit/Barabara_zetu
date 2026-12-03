@@ -2,7 +2,7 @@
 ## Intelligent Road Damage Detection and Monitoring System
 Link to Notebook: https://colab.research.google.com/drive/1jtGkutzdHmztEqeycK7olOnBysbv_5QI#scrollTo=5Yxe42vZyOxT
 Link to Drive with Data and Models: https://drive.google.com/drive/folders/1DC0cYaZ8B3XgWyHjSzaIYwURgKmhb2ze?usp=drive_link
-
+Link to Video : https://www.loom.com/share/0bfacf6b80aa4136a3a49df39d5f3f15
 
 
 **Barabara Zetu AI** is an end-to-end machine learning system designed to detect and classify road damage from images using computer vision and deep learning.
